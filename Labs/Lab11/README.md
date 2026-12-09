@@ -1,4 +1,4 @@
-# Lab 11: Publish and Run Docker Images with Docker Hub
+ # Lab 11: Publish and Run Docker Images with Docker Hub
 
 **Execution environment:** Your assigned Ubuntu server  
 **Submission repository:** `DevOps`  
